@@ -39,4 +39,4 @@ Premium Learning サブスクリプションの利用状況レポートについ
 
 また、更新されたレポートには、完了情報の詳細や学習者の不参加情報の可視化など、以前は利用できなかった追加のインサイトも含まれており、組織の学習活動をより包括的に把握することができます。
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。

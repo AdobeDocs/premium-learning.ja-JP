@@ -24,7 +24,7 @@ ht-degree: 0%
 
 カレンダーの招待状がない場合、またはパーソナライズされたリンクから参加できない場合は、次のバックアップ手順に従って会議室を起動します。
 
-1. [**[!UICONTROL My Learning &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings)に移動します。
+1. [**[!UICONTROL My Learning &#x200B;]**](https://experienceleague.adobe.com/ja/premium/learnings)に移動します。
 1. 「**[!UICONTROL 進行中の学習]**」セクションに移動します。
 1. **[!UICONTROL Live Instructor]**&#x200B;で、コースを探します。
 1. 概要で、「**[!UICONTROL セッションの詳細]**」タブに切り替えて、自分が参加している日を見つけます。
@@ -34,4 +34,4 @@ ht-degree: 0%
    >
    >会議室は開始時間の15分前に利用可能になります。
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
