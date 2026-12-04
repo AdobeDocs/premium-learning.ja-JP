@@ -1,11 +1,12 @@
 ---
 user-guide-title: Premium Learning ヘルプセンター
 user-guide-description: サブスクリプションのメリットや更新、コホートおよびライブインストラクターのコース準備、システム要件、スケジュールの変更やキャンセル、テクニカルサポートなど、Premium Learningに関する疑問の答えをご確認ください。
+hold: true
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 autotag-review: '2026-10-28T16:28:39.221Z'
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
 source-wordcount: '146'
 ht-degree: 3%
@@ -40,5 +41,5 @@ ht-degree: 3%
     - [ライブインストラクターコースの準備](/help/main-guide/live-instructor-course-readiness/course-preparation/prepare-for-live-instructor-course.md)
     - [ライブインストラクターのコースセッションに参加する](/help/main-guide/live-instructor-course-readiness/course-preparation/join-live-instructor-course-session.md)
   - 必要システム構成 {#lic-system-requirements}
-    - [ライブインストラクターのコースの必要システム構成](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
+    - [ライブコースの必要システム構成](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
     - [ソリューション別のその他の必要システム構成](/help/main-guide/live-instructor-course-readiness/system-requirements/additional-system-requirements-by-solution.md)
