@@ -1,15 +1,16 @@
 ---
 title: コホートライブセッションの必要システム構成
 description: Adobe Connectの設定ガイダンス、ハードウェアおよびソフトウェア要件、テクニカルサポートリソースを利用して、コホートライブセッションの準備をおこなうことができます。
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '369'
 ht-degree: 0%
 ---
 
@@ -52,5 +53,4 @@ a） デスクトップアプリケーションが既にインストールされ
 >
 >ログインしないでください。 会社のネットワークがブロックしなくても、ブラウザーのリンクにアクセスできることをテストしてください。 「お使いのAdobe IDはAdobe Experience Cloud ソリューションアカウントにリンクされていません」というメッセージが表示される場合があります。これは想定されています。 このリンクは、学習者がクラスの前に何かにアクセスすることを目的としたものではありません。 クラスの最初の日に、インストラクターはログインするための資格情報を提供します。
 
-
-
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。

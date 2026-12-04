@@ -1,15 +1,16 @@
 ---
 title: スケジュールの変更と解約のポリシー
 description: コホートまたはコース登録をキャンセルまたはスケジュール変更する方法について説明します。 登録解除する前に、適用されるポリシーを確認してください。
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '152'
+source-wordcount: '153'
 ht-degree: 0%
 ---
 
@@ -33,4 +34,4 @@ ht-degree: 0%
 
 スケジュールの変更、キャンセル、および表示しないポリシーについて詳しくは、[利用条件](/help/main-guide/terms-and-conditions.md)を参照してください。
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://adobe.service-now.com/adls?category=5)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。

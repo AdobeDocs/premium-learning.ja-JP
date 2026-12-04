@@ -1,15 +1,16 @@
 ---
 title: コホートサポート
 description: 不足しているコホートカレンダーの招待状を検索する方法、マイラーニングからライブセッションを起動する方法、サンドボックス環境とAdobe Connectの問題に関するヘルプを参照する方法について説明します。
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 07e74cd68f8d271c42b40fb554a773391e0ad0ed
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '312'
 ht-degree: 0%
 ---
 
@@ -43,7 +44,7 @@ ht-degree: 0%
 
 コホートの初日に、サンドボックス環境へのアクセスが提供されます。
 
-コホート活動を行う際に環境に問題が発生した場合は、[お問い合わせください](https://adobe.service-now.com/adls?category=27)。発生している問題について詳しく説明してください。
+コホート活動を行う際に環境に問題が発生した場合は、[お問い合わせください](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。発生している問題について詳しく説明してください。
 
 ## Adobe Connectに問題があります。
 
