@@ -1,7 +1,6 @@
 ---
 title: ライブインストラクターのコースセッションに参加する
 description: カレンダーの招待状が見つからない場合のバックアップ手順など、クラスのスケジュールされた日にライブインストラクターコースセッションに参加する方法を説明します。
-hold: true
 autotag-review: '2026-10-12T16:21:58.724Z'
 TQID: 'https://experienceleague.adobe.com/1iGMDIZ1LrAEqlmWxQrDm74csQvBSInkVcjP2-PmkpI'
 product_v2:
@@ -10,7 +9,7 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '155'
 ht-degree: 0%
