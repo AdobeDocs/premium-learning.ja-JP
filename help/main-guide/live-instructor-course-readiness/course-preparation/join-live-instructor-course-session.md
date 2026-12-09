@@ -1,7 +1,6 @@
 ---
 title: ライブインストラクターのコースセッションに参加する
 description: カレンダーの招待状が見つからない場合のバックアップ手順など、クラスのスケジュールされた日にライブインストラクターコースセッションに参加する方法を説明します。
-hold: true
 autotag-review: '2026-10-12T16:21:58.724Z'
 TQID: 'https://experienceleague.adobe.com/1iGMDIZ1LrAEqlmWxQrDm74csQvBSInkVcjP2-PmkpI'
 product_v2:
@@ -10,7 +9,7 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '155'
 ht-degree: 0%
@@ -24,7 +23,7 @@ ht-degree: 0%
 
 カレンダーの招待状がない場合、またはパーソナライズされたリンクから参加できない場合は、次のバックアップ手順に従って会議室を起動します。
 
-1. [**[!UICONTROL My Learning &#x200B;]**](https://experienceleague.adobe.com/ja/premium/learnings)に移動します。
+1. [**[!UICONTROL My Learning ]**](https://experienceleague.adobe.com/en/premium/learnings)に移動します。
 1. 「**[!UICONTROL 進行中の学習]**」セクションに移動します。
 1. **[!UICONTROL Live Instructor]**&#x200B;で、コースを探します。
 1. 概要で、「**[!UICONTROL セッションの詳細]**」タブに切り替えて、自分が参加している日を見つけます。
@@ -34,4 +33,4 @@ ht-degree: 0%
    >
    >会議室は開始時間の15分前に利用可能になります。
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case)。

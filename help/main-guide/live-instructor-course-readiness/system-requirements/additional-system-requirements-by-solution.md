@@ -1,7 +1,6 @@
 ---
 title: ソリューション別のその他の必要システム構成
 description: 選択したソリューションの追加のシステム要件を確認します。
-hold: true
 autotag-review: '2026-10-12T16:22:41.915Z'
 TQID: 'https://experienceleague.adobe.com/EBrmc-CFkCnw6k2MS692tpo8c29vbhgKOWfe-sEfwHQ'
 product_v2:
@@ -12,7 +11,7 @@ topic_v2:
     internal-label: Accessibility
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '292'
 ht-degree: 2%
@@ -30,7 +29,7 @@ ht-degree: 2%
 
 Adobe Experience Manager テクニカル コースの場合は、**[!DNL ReadyTech]**&#x200B;というバーチャル マシン ソフトウェアを使用します。 クラスの前に、次のことを確認してください。
 
-1. [&#x200B; パフォーマンスの事前確認](https://adobe.instructorled.training/system-precheck)を完了
+1. [ パフォーマンスの事前確認](https://adobe.instructorled.training/system-precheck)を完了
 1. アクセシビリティの事前確認を完了し、[[!DNL ReadyTech]  ログイン画面](https://axis.readytech.com/#/login)へのアクセスのみを確認します（ログインしないでください）。
 
 ## Adobe Campaign
@@ -39,7 +38,7 @@ Campaign クライアントはWindowsのみのアプリケーションです。 
 
 Windows マシンまたはソフトウェアをインストールする機能がない場合は、次のことを確認してください。
 
-1. [&#x200B; パフォーマンスの事前確認](https://adobe.instructorled.training/system-precheck)を完了
+1. [ パフォーマンスの事前確認](https://adobe.instructorled.training/system-precheck)を完了
 1. アクセシビリティの事前確認を完了し、[[!DNL ReadyTech]  ログイン画面](https://axis.readytech.com/#/login)へのアクセスのみを確認します（ログインしないでください）。
 
 ## Adobe Experience Platform
@@ -48,14 +47,14 @@ Windows マシンまたはソフトウェアをインストールする機能が
 
 ソフトウェアをインストールする機能がない場合は、次のことを確認してください。
 
-1. [&#x200B; パフォーマンスの事前確認](https://adobe.instructorled.training/system-precheck)を完了
+1. [ パフォーマンスの事前確認](https://adobe.instructorled.training/system-precheck)を完了
 1. アクセシビリティの事前確認を完了し、[[!DNL ReadyTech]  ログイン画面](https://axis.readytech.com/#/login)へのアクセスのみを確認します（ログインしないでください）。
 
 ## Adobe Target
 
 以下のChrome拡張機能をダウンロードしてインストールすることをお勧めします。
 
-* [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/ja/docs/experience-platform/debugger/home)
+* [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/en/docs/experience-platform/debugger/home)
 * [Adobe Target Visual Experience Composer](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca?pli=1)
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case)。
