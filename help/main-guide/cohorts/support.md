@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '312'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 
@@ -41,9 +41,9 @@ ht-degree: 0%
 
 ## 環境に問題があります。
 
-コホートの初日に、サンドボックス環境へのアクセスが提供されます。
+コホートを開始する24時間前に、サンドボックス環境へのアクセス権が付与されます。
 
-コホート活動を行う際に環境に問題が発生した場合は、[お問い合わせください](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。発生している問題について詳しく説明してください。
+コホート活動を行う際に環境に問題が発生した場合は、[お問い合わせください](https://experienceleague.adobe.com/support/v2/ja/open-case)。発生している問題について詳しく説明してください。
 
 ## Adobe Connectに問題があります。
 
