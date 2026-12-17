@@ -43,4 +43,4 @@ ht-degree: 0%
 
 Adobe認定に準拠したコホートについては、関連する認定試験に備えるためのヒントやガイダンスも提供されています。
 
-コホート完了バッジは、[自分の実績](https://experienceleague.adobe.com/en/premium/my-achievements)で利用できます。
+コホート完了バッジは、[自分の実績](https://experienceleague.adobe.com/ja/premium/my-achievements)で利用できます。
