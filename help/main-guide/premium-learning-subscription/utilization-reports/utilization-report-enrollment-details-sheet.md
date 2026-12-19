@@ -46,4 +46,4 @@ ht-degree: 0%
 - 各行= 1人の学習者ではなく、1つのコース登録。 3つのコースを持つ学習者が3回表示されます。
 - セルフペースの行では、クラス配信ステータス、出席、クラス開始/終了、タイムゾーンの空白が常に表示されます。これらの列は、ライブセッションにのみ適用されます。
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/ja/open-case)。
