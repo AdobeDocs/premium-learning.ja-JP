@@ -33,4 +33,4 @@ ht-degree: 0%
    >
    >会議室は開始時間の15分前に利用可能になります。
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/ja/open-case)。

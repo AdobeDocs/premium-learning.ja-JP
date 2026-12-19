@@ -57,4 +57,4 @@ Windows マシンまたはソフトウェアをインストールする機能が
 * [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/ja/docs/experience-platform/debugger/home)
 * [Adobe Target Visual Experience Composer](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca?pli=1)
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/ja/open-case)。

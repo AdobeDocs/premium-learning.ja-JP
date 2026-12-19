@@ -65,14 +65,14 @@ ht-degree: 0%
 
 ## オンデマンド動画の再生に問題があります（読み込まれない、プレーヤーが動かない、モジュールが見つからないなど）。 どうすればよいですか？
 
-成功せずにブラウザーキャッシュをクリアしようとしたことがある場合は、スクリーンショット、オンデマンドコースのタイトル、問題の説明を添えて[お問い合わせください](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
+成功せずにブラウザーキャッシュをクリアしようとしたことがある場合は、スクリーンショット、オンデマンドコースのタイトル、問題の説明を添えて[お問い合わせください](https://experienceleague.adobe.com/support/v2/ja/open-case)。
 
 ## サンドボックス環境に問題があります。
 
-サンドボックス環境でプロビジョニングが完了したが、アクセスの問題が発生している場合は、[環境サポートチームにお問い合わせください](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
+サンドボックス環境でプロビジョニングが完了したが、アクセスの問題が発生している場合は、[環境サポートチームにお問い合わせください](https://experienceleague.adobe.com/support/v2/ja/open-case)。
 
 ## メール配信のヒント
 
 学習メールとカレンダーの招待状が[plsnore@adobe.com](mailto:plsnore@adobe.com)から送信されます（返信不可アドレス）。 重要な最新情報を確実に受け取るには、このメールアドレスを連絡先または安全な送信者リストに追加します。 電子メールを見逃したと思われる場合は、迷惑メールフォルダーと、フィルタリングされた受信トレイのタブ（Outlookの「**[!UICONTROL その他]**」タブなど）を確認してください。
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/ja/open-case)。

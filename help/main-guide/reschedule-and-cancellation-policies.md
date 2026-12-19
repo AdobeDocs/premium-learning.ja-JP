@@ -33,4 +33,4 @@ ht-degree: 0%
 
 スケジュールの変更、キャンセル、および表示しないポリシーについて詳しくは、[利用条件](/help/main-guide/terms-and-conditions.md)を参照してください。
 
-**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/en/open-case?lang=ja)。
+**ここに表示されていない質問ですか？** [お問い合わせ](https://experienceleague.adobe.com/support/v2/ja/open-case)。
